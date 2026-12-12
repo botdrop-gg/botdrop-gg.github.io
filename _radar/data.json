@@ -1,14 +1,14 @@
 {
- "checked": "2026-12-11T07:39:13Z",
- "changed": "2026-12-11T07:39:13Z",
+ "checked": "2026-12-12T02:34:16Z",
+ "changed": "2026-12-12T02:34:16Z",
  "sources": {
   "Epic": {
    "ok": true,
-   "at": "2026-12-11T07:39:13Z"
+   "at": "2026-12-12T02:34:16Z"
   },
   "Steam": {
    "ok": true,
-   "at": "2026-12-11T07:39:13Z"
+   "at": "2026-12-12T02:34:16Z"
   }
  },
  "items": [
@@ -38,15 +38,27 @@
   },
   {
    "store": "Steam",
-   "id": "steam:204450:1929633",
-   "title": "Call of Juarez: Gunslinger",
-   "url": "https://store.steampowered.com/app/204450/Call_of_Juarez_Gunslinger",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/204450/header.jpg?t=1794323968",
+   "id": "steam:1300710:1963242",
+   "title": "Dying Light - Hellraid",
+   "url": "https://store.steampowered.com/app/1300710/Dying_Light_Hellraid",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1300710/header.jpg?t=1795568851",
    "start": "",
-   "end": "2026-12-11T18:00:00Z",
-   "kind": "game",
-   "base": "",
-   "seen": "2026-12-09T21:17:36Z"
+   "end": "2026-12-13T11:00:00Z",
+   "kind": "addon",
+   "base": "Dying Light",
+   "seen": "2026-12-12T02:34:16Z"
+  },
+  {
+   "store": "Steam",
+   "id": "steam:4355450:1963238",
+   "title": "Dying Light: The Beast - Action Hero Essentials",
+   "url": "https://store.steampowered.com/app/4355450/Dying_Light_The_Beast_Action_Hero_Essentials",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4355450/3cc9c5a35b6b44acae2d5f013eca1a38d37e1a30/header.jpg?t=1795568763",
+   "start": "",
+   "end": "2026-12-13T11:00:00Z",
+   "kind": "addon",
+   "base": "Dying Light: The Beast",
+   "seen": "2026-12-12T02:34:16Z"
   },
   {
    "store": "Steam",
@@ -74,6 +86,28 @@
   }
  ],
  "history": [
+  {
+   "id": "steam:1300710:1963242",
+   "store": "Steam",
+   "title": "Dying Light - Hellraid",
+   "url": "https://store.steampowered.com/app/1300710/Dying_Light_Hellraid",
+   "start": "",
+   "end": "2026-12-13T11:00:00Z",
+   "kind": "addon",
+   "base": "Dying Light",
+   "seen": "2026-12-12T02:34:16Z"
+  },
+  {
+   "id": "steam:4355450:1963238",
+   "store": "Steam",
+   "title": "Dying Light: The Beast - Action Hero Essentials",
+   "url": "https://store.steampowered.com/app/4355450/Dying_Light_The_Beast_Action_Hero_Essentials",
+   "start": "",
+   "end": "2026-12-13T11:00:00Z",
+   "kind": "addon",
+   "base": "Dying Light: The Beast",
+   "seen": "2026-12-12T02:34:16Z"
+  },
   {
    "id": "epic:b5d4165634b946f2a40e5162a7b6288f:2026-12-17T16:00:00Z",
    "store": "Epic",
