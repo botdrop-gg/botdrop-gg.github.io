@@ -1,40 +1,40 @@
 {
- "checked": "2026-12-17T10:01:10Z",
- "changed": "2026-12-17T10:01:10Z",
+ "checked": "2026-12-17T17:57:06Z",
+ "changed": "2026-12-17T17:57:06Z",
  "sources": {
   "Epic": {
    "ok": true,
-   "at": "2026-12-17T10:01:10Z"
+   "at": "2026-12-17T17:57:06Z"
   },
   "Steam": {
    "ok": true,
-   "at": "2026-12-17T10:01:10Z"
+   "at": "2026-12-17T17:57:06Z"
   }
  },
  "items": [
   {
    "store": "Epic",
-   "id": "epic:641526672f1141f68b0c0d2ae293e523:2026-12-10T16:00:00Z",
-   "title": "Skull and Bones Deluxe Edition",
-   "url": "https://store.epicgames.com/en-US/p/skull-and-bones--deluxe-edition",
-   "img": "https://cdn1.epicgames.com/offer/0c05e0889c3e42a4be1d81077d6e653a/EGST_Edition_Thumbnail_1920X1080_1920x1080-2d37d0c820514baa97ee137291b9b4c9",
-   "start": "2026-12-10T16:00:00Z",
-   "end": "2026-12-17T16:00:00Z",
-   "kind": "f2p_bonus",
-   "base": "",
-   "seen": "2026-12-04T04:30:14Z"
-  },
-  {
-   "store": "Epic",
    "id": "epic:b5d4165634b946f2a40e5162a7b6288f:2026-12-17T16:00:00Z",
-   "title": "Mystery Game 2 - Holiday Sale 2026",
-   "url": "https://store.epicgames.com/en-US/free-games",
-   "img": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
+   "title": "My Time at Sandrock",
+   "url": "https://store.epicgames.com/en-US/p/my-time-at-sandrock",
+   "img": "https://cdn1.epicgames.com/offer/e65d8864e0e84d6eb7fe228b2041c15f/EGS_MyTimeatSandrock_PatheaGames_S1_2560x1440-12c91c4639a51adc5d9064f72a35efe5",
    "start": "2026-12-17T16:00:00Z",
    "end": "2026-12-18T16:00:00Z",
    "kind": "f2p_bonus",
    "base": "",
    "seen": "2026-12-11T07:39:13Z"
+  },
+  {
+   "store": "Epic",
+   "id": "epic:7b086ec5e2da42aa95a0197c4bea79e2:2026-12-18T16:00:00Z",
+   "title": "Mystery Game 3 - Holiday Sale 2026",
+   "url": "https://store.epicgames.com/en-US/free-games",
+   "img": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
+   "start": "2026-12-18T16:00:00Z",
+   "end": "2026-12-19T16:00:00Z",
+   "kind": "f2p_bonus",
+   "base": "",
+   "seen": "2026-12-17T17:57:06Z"
   },
   {
    "store": "Steam",
@@ -50,6 +50,17 @@
   }
  ],
  "history": [
+  {
+   "id": "epic:7b086ec5e2da42aa95a0197c4bea79e2:2026-12-18T16:00:00Z",
+   "store": "Epic",
+   "title": "Mystery Game 3 - Holiday Sale 2026",
+   "url": "https://store.epicgames.com/en-US/free-games",
+   "start": "2026-12-18T16:00:00Z",
+   "end": "2026-12-19T16:00:00Z",
+   "kind": "f2p_bonus",
+   "base": "",
+   "seen": "2026-12-17T17:57:06Z"
+  },
   {
    "id": "steam:1300710:1963242",
    "store": "Steam",
@@ -75,8 +86,8 @@
   {
    "id": "epic:b5d4165634b946f2a40e5162a7b6288f:2026-12-17T16:00:00Z",
    "store": "Epic",
-   "title": "Mystery Game 2 - Holiday Sale 2026",
-   "url": "https://store.epicgames.com/en-US/free-games",
+   "title": "My Time at Sandrock",
+   "url": "https://store.epicgames.com/en-US/p/my-time-at-sandrock",
    "start": "2026-12-17T16:00:00Z",
    "end": "2026-12-18T16:00:00Z",
    "kind": "f2p_bonus",
