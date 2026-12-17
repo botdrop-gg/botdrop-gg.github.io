@@ -1,14 +1,14 @@
 {
- "checked": "2026-12-17T17:57:06Z",
- "changed": "2026-12-17T17:57:06Z",
+ "checked": "2026-12-17T22:13:17Z",
+ "changed": "2026-12-17T22:13:17Z",
  "sources": {
   "Epic": {
    "ok": true,
-   "at": "2026-12-17T17:57:06Z"
+   "at": "2026-12-17T22:13:17Z"
   },
   "Steam": {
    "ok": true,
-   "at": "2026-12-17T17:57:06Z"
+   "at": "2026-12-17T22:13:17Z"
   }
  },
  "items": [
@@ -47,9 +47,55 @@
    "kind": "addon",
    "base": "World of Warships",
    "seen": "2026-12-04T04:30:14Z"
+  },
+  {
+   "store": "Steam",
+   "id": "steam:222621:1998885",
+   "title": "The Holiday Express",
+   "url": "https://store.steampowered.com/app/222621/The_Holiday_Express",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/222621/header.jpg?t=1796406978",
+   "start": "",
+   "end": "2027-01-04T18:00:00Z",
+   "kind": "addon",
+   "base": "Train Simulator Classic",
+   "seen": "2026-12-17T22:13:17Z"
+  },
+  {
+   "store": "Steam",
+   "id": "steam:4680240:1946142",
+   "title": "Train Sim World® 7: Metrolink Holiday Train Pack",
+   "url": "https://store.steampowered.com/app/4680240/Train_Sim_World_7_Metrolink_Holiday_Train_Pack",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4680240/e932b5f635618128a67cc28aeb85d054eadf0ed4/header.jpg?t=1797532564",
+   "start": "",
+   "end": "2027-01-04T18:00:00Z",
+   "kind": "addon",
+   "base": "Train Sim World® 7 ",
+   "seen": "2026-12-17T22:13:17Z"
   }
  ],
  "history": [
+  {
+   "id": "steam:222621:1998885",
+   "store": "Steam",
+   "title": "The Holiday Express",
+   "url": "https://store.steampowered.com/app/222621/The_Holiday_Express",
+   "start": "",
+   "end": "2027-01-04T18:00:00Z",
+   "kind": "addon",
+   "base": "Train Simulator Classic",
+   "seen": "2026-12-17T22:13:17Z"
+  },
+  {
+   "id": "steam:4680240:1946142",
+   "store": "Steam",
+   "title": "Train Sim World® 7: Metrolink Holiday Train Pack",
+   "url": "https://store.steampowered.com/app/4680240/Train_Sim_World_7_Metrolink_Holiday_Train_Pack",
+   "start": "",
+   "end": "2027-01-04T18:00:00Z",
+   "kind": "addon",
+   "base": "Train Sim World® 7 ",
+   "seen": "2026-12-17T22:13:17Z"
+  },
   {
    "id": "epic:7b086ec5e2da42aa95a0197c4bea79e2:2026-12-18T16:00:00Z",
    "store": "Epic",
