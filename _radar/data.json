@@ -1,40 +1,64 @@
 {
- "checked": "2026-12-18T12:57:44Z",
- "changed": "2026-12-17T22:13:17Z",
+ "checked": "2026-12-18T19:49:29Z",
+ "changed": "2026-12-18T19:49:29Z",
  "sources": {
   "Epic": {
    "ok": true,
-   "at": "2026-12-18T12:57:44Z"
+   "at": "2026-12-18T19:49:29Z"
   },
   "Steam": {
    "ok": true,
-   "at": "2026-12-18T12:57:44Z"
+   "at": "2026-12-18T19:49:29Z"
   }
  },
  "items": [
   {
    "store": "Epic",
-   "id": "epic:b5d4165634b946f2a40e5162a7b6288f:2026-12-17T16:00:00Z",
-   "title": "My Time at Sandrock",
-   "url": "https://store.epicgames.com/en-US/p/my-time-at-sandrock",
-   "img": "https://cdn1.epicgames.com/offer/e65d8864e0e84d6eb7fe228b2041c15f/EGS_MyTimeatSandrock_PatheaGames_S1_2560x1440-12c91c4639a51adc5d9064f72a35efe5",
-   "start": "2026-12-17T16:00:00Z",
-   "end": "2026-12-18T16:00:00Z",
-   "kind": "f2p_bonus",
-   "base": "",
-   "seen": "2026-12-11T07:39:13Z"
-  },
-  {
-   "store": "Epic",
    "id": "epic:7b086ec5e2da42aa95a0197c4bea79e2:2026-12-18T16:00:00Z",
-   "title": "Mystery Game 3 - Holiday Sale 2026",
-   "url": "https://store.epicgames.com/en-US/free-games",
-   "img": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
+   "title": "PlateUp!",
+   "url": "https://store.epicgames.com/en-US/p/plateup-a99631",
+   "img": "https://cdn1.epicgames.com/spt-assets/c77b556bacac4a69b76989c30e1731a7/plateup-komv5.png",
    "start": "2026-12-18T16:00:00Z",
    "end": "2026-12-19T16:00:00Z",
    "kind": "f2p_bonus",
    "base": "",
    "seen": "2026-12-17T17:57:06Z"
+  },
+  {
+   "store": "Epic",
+   "id": "epic:72467132b3e742c79481a79eaf6c9acc:2026-12-19T16:00:00Z",
+   "title": "Mystery Game 4 - Holiday Sale 2026",
+   "url": "https://store.epicgames.com/en-US/free-games",
+   "img": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
+   "start": "2026-12-19T16:00:00Z",
+   "end": "2026-12-20T16:00:00Z",
+   "kind": "f2p_bonus",
+   "base": "",
+   "seen": "2026-12-18T19:49:29Z"
+  },
+  {
+   "store": "Steam",
+   "id": "steam:2828470:1998899",
+   "title": "HITMAN WOA - The Undying Pack",
+   "url": "https://store.steampowered.com/app/2828470/HITMAN_WOA_The_Undying_Pack",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2828470/77b50322bfc89aa830e2088da3b2e19862b21aa5/header.jpg?t=1796407626",
+   "start": "",
+   "end": "2026-12-19T18:00:00Z",
+   "kind": "addon",
+   "base": "HITMAN World of Assassination",
+   "seen": "2026-12-18T19:49:29Z"
+  },
+  {
+   "store": "Steam",
+   "id": "steam:5711280:2031830",
+   "title": "Vampire Party",
+   "url": "https://store.steampowered.com/app/5711280/Vampire_Party",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5711280/621a051d00730c1833ef5745e105aeb2fa2803b2/header.jpg?t=1797617979",
+   "start": "",
+   "end": "2026-12-20T16:00:00Z",
+   "kind": "game",
+   "base": "",
+   "seen": "2026-12-18T19:49:29Z"
   },
   {
    "store": "Steam",
@@ -75,6 +99,39 @@
  ],
  "history": [
   {
+   "id": "epic:72467132b3e742c79481a79eaf6c9acc:2026-12-19T16:00:00Z",
+   "store": "Epic",
+   "title": "Mystery Game 4 - Holiday Sale 2026",
+   "url": "https://store.epicgames.com/en-US/free-games",
+   "start": "2026-12-19T16:00:00Z",
+   "end": "2026-12-20T16:00:00Z",
+   "kind": "f2p_bonus",
+   "base": "",
+   "seen": "2026-12-18T19:49:29Z"
+  },
+  {
+   "id": "steam:2828470:1998899",
+   "store": "Steam",
+   "title": "HITMAN WOA - The Undying Pack",
+   "url": "https://store.steampowered.com/app/2828470/HITMAN_WOA_The_Undying_Pack",
+   "start": "",
+   "end": "2026-12-19T18:00:00Z",
+   "kind": "addon",
+   "base": "HITMAN World of Assassination",
+   "seen": "2026-12-18T19:49:29Z"
+  },
+  {
+   "id": "steam:5711280:2031830",
+   "store": "Steam",
+   "title": "Vampire Party",
+   "url": "https://store.steampowered.com/app/5711280/Vampire_Party",
+   "start": "",
+   "end": "2026-12-20T16:00:00Z",
+   "kind": "game",
+   "base": "",
+   "seen": "2026-12-18T19:49:29Z"
+  },
+  {
    "id": "steam:222621:1998885",
    "store": "Steam",
    "title": "The Holiday Express",
@@ -99,8 +156,8 @@
   {
    "id": "epic:7b086ec5e2da42aa95a0197c4bea79e2:2026-12-18T16:00:00Z",
    "store": "Epic",
-   "title": "Mystery Game 3 - Holiday Sale 2026",
-   "url": "https://store.epicgames.com/en-US/free-games",
+   "title": "PlateUp!",
+   "url": "https://store.epicgames.com/en-US/p/plateup-a99631",
    "start": "2026-12-18T16:00:00Z",
    "end": "2026-12-19T16:00:00Z",
    "kind": "f2p_bonus",
