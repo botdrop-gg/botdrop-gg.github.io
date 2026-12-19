@@ -1,14 +1,14 @@
 {
- "checked": "2026-12-19T17:10:41Z",
- "changed": "2026-12-19T17:10:41Z",
+ "checked": "2026-12-19T21:27:20Z",
+ "changed": "2026-12-19T21:27:20Z",
  "sources": {
   "Epic": {
    "ok": true,
-   "at": "2026-12-19T17:10:41Z"
+   "at": "2026-12-19T21:27:20Z"
   },
   "Steam": {
    "ok": true,
-   "at": "2026-12-19T17:10:41Z"
+   "at": "2026-12-19T21:27:20Z"
   }
  },
  "items": [
@@ -35,18 +35,6 @@
    "kind": "f2p_bonus",
    "base": "",
    "seen": "2026-12-19T17:10:41Z"
-  },
-  {
-   "store": "Steam",
-   "id": "steam:2828470:1998899",
-   "title": "HITMAN WOA - The Undying Pack",
-   "url": "https://store.steampowered.com/app/2828470/HITMAN_WOA_The_Undying_Pack",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2828470/77b50322bfc89aa830e2088da3b2e19862b21aa5/header.jpg?t=1796407626",
-   "start": "",
-   "end": "2026-12-19T18:00:00Z",
-   "kind": "addon",
-   "base": "HITMAN World of Assassination",
-   "seen": "2026-12-18T19:49:29Z"
   },
   {
    "store": "Steam",
