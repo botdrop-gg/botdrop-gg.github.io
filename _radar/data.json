@@ -1,35 +1,23 @@
 {
- "checked": "2026-12-20T12:33:44Z",
- "changed": "2026-12-19T21:27:20Z",
+ "checked": "2026-12-20T19:23:20Z",
+ "changed": "2026-12-20T19:23:20Z",
  "sources": {
   "Epic": {
    "ok": true,
-   "at": "2026-12-20T12:33:44Z"
+   "at": "2026-12-20T19:23:20Z"
   },
   "Steam": {
    "ok": true,
-   "at": "2026-12-20T12:33:44Z"
+   "at": "2026-12-20T19:23:20Z"
   }
  },
  "items": [
   {
    "store": "Epic",
-   "id": "epic:72467132b3e742c79481a79eaf6c9acc:2026-12-19T16:00:00Z",
-   "title": "1000xRESIST",
-   "url": "https://store.epicgames.com/en-US/p/1000xresist-fd0537",
-   "img": "https://cdn1.epicgames.com/spt-assets/5c9efe4c33014823b7975b59edc59d5d/1000xresist-1igwe.jpg",
-   "start": "2026-12-19T16:00:00Z",
-   "end": "2026-12-20T16:00:00Z",
-   "kind": "f2p_bonus",
-   "base": "",
-   "seen": "2026-12-18T19:49:29Z"
-  },
-  {
-   "store": "Epic",
    "id": "epic:81a75596086e4f83892d91474be74590:2026-12-20T16:00:00Z",
-   "title": "Mystery Game 5 - Holiday Sale 2026",
-   "url": "https://store.epicgames.com/en-US/free-games",
-   "img": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
+   "title": "Graveyard Keeper",
+   "url": "https://store.epicgames.com/en-US/p/graveyard-keeper-fa5116",
+   "img": "https://cdn1.epicgames.com/spt-assets/63b9c2996a694b0f8e0d5c6809437352/graveyard-keeper-1edcw.png",
    "start": "2026-12-20T16:00:00Z",
    "end": "2026-12-21T16:00:00Z",
    "kind": "f2p_bonus",
@@ -37,16 +25,16 @@
    "seen": "2026-12-19T17:10:41Z"
   },
   {
-   "store": "Steam",
-   "id": "steam:5711280:2031830",
-   "title": "Vampire Party",
-   "url": "https://store.steampowered.com/app/5711280/Vampire_Party",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5711280/621a051d00730c1833ef5745e105aeb2fa2803b2/header.jpg?t=1797637102",
-   "start": "",
-   "end": "2026-12-20T16:00:00Z",
-   "kind": "game",
+   "store": "Epic",
+   "id": "epic:74af9838712c44f7a8c3fd70a42b8acb:2026-12-21T16:00:00Z",
+   "title": "Mystery Game 6 - Holiday Sale 2026",
+   "url": "https://store.epicgames.com/en-US/free-games",
+   "img": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
+   "start": "2026-12-21T16:00:00Z",
+   "end": "2026-12-22T16:00:00Z",
+   "kind": "f2p_bonus",
    "base": "",
-   "seen": "2026-12-18T19:49:29Z"
+   "seen": "2026-12-20T19:23:20Z"
   },
   {
    "store": "Steam",
@@ -87,10 +75,21 @@
  ],
  "history": [
   {
+   "id": "epic:74af9838712c44f7a8c3fd70a42b8acb:2026-12-21T16:00:00Z",
+   "store": "Epic",
+   "title": "Mystery Game 6 - Holiday Sale 2026",
+   "url": "https://store.epicgames.com/en-US/free-games",
+   "start": "2026-12-21T16:00:00Z",
+   "end": "2026-12-22T16:00:00Z",
+   "kind": "f2p_bonus",
+   "base": "",
+   "seen": "2026-12-20T19:23:20Z"
+  },
+  {
    "id": "epic:81a75596086e4f83892d91474be74590:2026-12-20T16:00:00Z",
    "store": "Epic",
-   "title": "Mystery Game 5 - Holiday Sale 2026",
-   "url": "https://store.epicgames.com/en-US/free-games",
+   "title": "Graveyard Keeper",
+   "url": "https://store.epicgames.com/en-US/p/graveyard-keeper-fa5116",
    "start": "2026-12-20T16:00:00Z",
    "end": "2026-12-21T16:00:00Z",
    "kind": "f2p_bonus",
