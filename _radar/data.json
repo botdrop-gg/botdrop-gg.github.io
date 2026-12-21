@@ -1,40 +1,40 @@
 {
- "checked": "2026-12-21T10:49:45Z",
- "changed": "2026-12-20T19:23:20Z",
+ "checked": "2026-12-21T21:08:47Z",
+ "changed": "2026-12-21T21:08:47Z",
  "sources": {
   "Epic": {
    "ok": true,
-   "at": "2026-12-21T10:49:45Z"
+   "at": "2026-12-21T21:08:47Z"
   },
   "Steam": {
    "ok": true,
-   "at": "2026-12-21T10:49:45Z"
+   "at": "2026-12-21T21:08:47Z"
   }
  },
  "items": [
   {
    "store": "Epic",
-   "id": "epic:81a75596086e4f83892d91474be74590:2026-12-20T16:00:00Z",
-   "title": "Graveyard Keeper",
-   "url": "https://store.epicgames.com/en-US/p/graveyard-keeper-fa5116",
-   "img": "https://cdn1.epicgames.com/spt-assets/63b9c2996a694b0f8e0d5c6809437352/graveyard-keeper-1edcw.png",
-   "start": "2026-12-20T16:00:00Z",
-   "end": "2026-12-21T16:00:00Z",
-   "kind": "f2p_bonus",
-   "base": "",
-   "seen": "2026-12-19T17:10:41Z"
-  },
-  {
-   "store": "Epic",
    "id": "epic:74af9838712c44f7a8c3fd70a42b8acb:2026-12-21T16:00:00Z",
-   "title": "Mystery Game 6 - Holiday Sale 2026",
-   "url": "https://store.epicgames.com/en-US/free-games",
-   "img": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
+   "title": "Demonic Mahjong",
+   "url": "https://store.epicgames.com/en-US/p/demonic-mahjong-b2778d",
+   "img": "https://cdn1.epicgames.com/spt-assets/deab0f327953498eadab2da419bd91f6/demonic-mahjong-185x7.png",
    "start": "2026-12-21T16:00:00Z",
    "end": "2026-12-22T16:00:00Z",
    "kind": "f2p_bonus",
    "base": "",
    "seen": "2026-12-20T19:23:20Z"
+  },
+  {
+   "store": "Epic",
+   "id": "epic:b2472cbf4aba450cb3b11381e23636a8:2026-12-22T16:00:00Z",
+   "title": "Mystery Game 7 - Holiday Sale 2026",
+   "url": "https://store.epicgames.com/en-US/free-games",
+   "img": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
+   "start": "2026-12-22T16:00:00Z",
+   "end": "2026-12-23T16:00:00Z",
+   "kind": "f2p_bonus",
+   "base": "",
+   "seen": "2026-12-21T21:08:47Z"
   },
   {
    "store": "Steam",
@@ -47,6 +47,18 @@
    "kind": "addon",
    "base": "World of Warships",
    "seen": "2026-12-04T04:30:14Z"
+  },
+  {
+   "store": "Steam",
+   "id": "steam:5557680:1999404",
+   "title": "Avatar Legends: The Fighting Game - Tagah Character Pack",
+   "url": "https://store.steampowered.com/app/5557680/Avatar_Legends_The_Fighting_Game_Tagah_Character_Pack",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5557680/347e3ee36dd381a82a52a7e00eadc27d3462d88e/header.jpg?t=1797878743",
+   "start": "",
+   "end": "2026-12-28T17:00:00Z",
+   "kind": "addon",
+   "base": "Avatar Legends: The Fighting Game",
+   "seen": "2026-12-21T21:08:47Z"
   },
   {
    "store": "Steam",
@@ -75,10 +87,32 @@
  ],
  "history": [
   {
+   "id": "epic:b2472cbf4aba450cb3b11381e23636a8:2026-12-22T16:00:00Z",
+   "store": "Epic",
+   "title": "Mystery Game 7 - Holiday Sale 2026",
+   "url": "https://store.epicgames.com/en-US/free-games",
+   "start": "2026-12-22T16:00:00Z",
+   "end": "2026-12-23T16:00:00Z",
+   "kind": "f2p_bonus",
+   "base": "",
+   "seen": "2026-12-21T21:08:47Z"
+  },
+  {
+   "id": "steam:5557680:1999404",
+   "store": "Steam",
+   "title": "Avatar Legends: The Fighting Game - Tagah Character Pack",
+   "url": "https://store.steampowered.com/app/5557680/Avatar_Legends_The_Fighting_Game_Tagah_Character_Pack",
+   "start": "",
+   "end": "2026-12-28T17:00:00Z",
+   "kind": "addon",
+   "base": "Avatar Legends: The Fighting Game",
+   "seen": "2026-12-21T21:08:47Z"
+  },
+  {
    "id": "epic:74af9838712c44f7a8c3fd70a42b8acb:2026-12-21T16:00:00Z",
    "store": "Epic",
-   "title": "Mystery Game 6 - Holiday Sale 2026",
-   "url": "https://store.epicgames.com/en-US/free-games",
+   "title": "Demonic Mahjong",
+   "url": "https://store.epicgames.com/en-US/p/demonic-mahjong-b2778d",
    "start": "2026-12-21T16:00:00Z",
    "end": "2026-12-22T16:00:00Z",
    "kind": "f2p_bonus",
