@@ -1,40 +1,40 @@
 {
- "checked": "2026-12-22T10:26:31Z",
- "changed": "2026-12-22T10:26:31Z",
+ "checked": "2026-12-22T19:25:43Z",
+ "changed": "2026-12-22T19:25:43Z",
  "sources": {
   "Epic": {
    "ok": true,
-   "at": "2026-12-22T10:26:31Z"
+   "at": "2026-12-22T19:25:43Z"
   },
   "Steam": {
    "ok": true,
-   "at": "2026-12-22T10:26:31Z"
+   "at": "2026-12-22T19:25:43Z"
   }
  },
  "items": [
   {
    "store": "Epic",
-   "id": "epic:74af9838712c44f7a8c3fd70a42b8acb:2026-12-21T16:00:00Z",
-   "title": "Demonic Mahjong",
-   "url": "https://store.epicgames.com/en-US/p/demonic-mahjong-b2778d",
-   "img": "https://cdn1.epicgames.com/spt-assets/deab0f327953498eadab2da419bd91f6/demonic-mahjong-185x7.png",
-   "start": "2026-12-21T16:00:00Z",
-   "end": "2026-12-22T16:00:00Z",
-   "kind": "f2p_bonus",
-   "base": "",
-   "seen": "2026-12-20T19:23:20Z"
-  },
-  {
-   "store": "Epic",
    "id": "epic:b2472cbf4aba450cb3b11381e23636a8:2026-12-22T16:00:00Z",
-   "title": "Mystery Game 7 - Holiday Sale 2026",
-   "url": "https://store.epicgames.com/en-US/free-games",
-   "img": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
+   "title": "Dungeon Clawler",
+   "url": "https://store.epicgames.com/en-US/p/dungeon-clawler-e9f16f",
+   "img": "https://cdn1.epicgames.com/spt-assets/501429a4254b439b9786564447bf28dc/dungeon-clawler-7sfc6.png",
    "start": "2026-12-22T16:00:00Z",
    "end": "2026-12-23T16:00:00Z",
    "kind": "f2p_bonus",
    "base": "",
    "seen": "2026-12-21T21:08:47Z"
+  },
+  {
+   "store": "Epic",
+   "id": "epic:86cc1add6fcb4338a3507126ecb8c12b:2026-12-23T16:00:00Z",
+   "title": "Mystery Game 8 - Holiday Sale 2026",
+   "url": "https://store.epicgames.com/en-US/free-games",
+   "img": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
+   "start": "2026-12-23T16:00:00Z",
+   "end": "2026-12-24T16:00:00Z",
+   "kind": "f2p_bonus",
+   "base": "",
+   "seen": "2026-12-22T19:25:43Z"
   },
   {
    "store": "Steam",
@@ -87,10 +87,21 @@
  ],
  "history": [
   {
+   "id": "epic:86cc1add6fcb4338a3507126ecb8c12b:2026-12-23T16:00:00Z",
+   "store": "Epic",
+   "title": "Mystery Game 8 - Holiday Sale 2026",
+   "url": "https://store.epicgames.com/en-US/free-games",
+   "start": "2026-12-23T16:00:00Z",
+   "end": "2026-12-24T16:00:00Z",
+   "kind": "f2p_bonus",
+   "base": "",
+   "seen": "2026-12-22T19:25:43Z"
+  },
+  {
    "id": "epic:b2472cbf4aba450cb3b11381e23636a8:2026-12-22T16:00:00Z",
    "store": "Epic",
-   "title": "Mystery Game 7 - Holiday Sale 2026",
-   "url": "https://store.epicgames.com/en-US/free-games",
+   "title": "Dungeon Clawler",
+   "url": "https://store.epicgames.com/en-US/p/dungeon-clawler-e9f16f",
    "start": "2026-12-22T16:00:00Z",
    "end": "2026-12-23T16:00:00Z",
    "kind": "f2p_bonus",
