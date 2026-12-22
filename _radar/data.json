@@ -1,14 +1,14 @@
 {
- "checked": "2026-12-21T21:08:47Z",
- "changed": "2026-12-21T21:08:47Z",
+ "checked": "2026-12-22T10:26:31Z",
+ "changed": "2026-12-22T10:26:31Z",
  "sources": {
   "Epic": {
    "ok": true,
-   "at": "2026-12-21T21:08:47Z"
+   "at": "2026-12-22T10:26:31Z"
   },
   "Steam": {
    "ok": true,
-   "at": "2026-12-21T21:08:47Z"
+   "at": "2026-12-22T10:26:31Z"
   }
  },
  "items": [
@@ -53,7 +53,7 @@
    "id": "steam:5557680:1999404",
    "title": "Avatar Legends: The Fighting Game - Tagah Character Pack",
    "url": "https://store.steampowered.com/app/5557680/Avatar_Legends_The_Fighting_Game_Tagah_Character_Pack",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5557680/347e3ee36dd381a82a52a7e00eadc27d3462d88e/header.jpg?t=1797878743",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5557680/347e3ee36dd381a82a52a7e00eadc27d3462d88e/header.jpg?t=1797908661",
    "start": "",
    "end": "2026-12-28T17:00:00Z",
    "kind": "addon",
