@@ -1,40 +1,40 @@
 {
- "checked": "2026-12-23T10:22:12Z",
- "changed": "2026-12-22T19:25:43Z",
+ "checked": "2026-12-23T19:06:16Z",
+ "changed": "2026-12-23T19:06:16Z",
  "sources": {
   "Epic": {
    "ok": true,
-   "at": "2026-12-23T10:22:12Z"
+   "at": "2026-12-23T19:06:16Z"
   },
   "Steam": {
    "ok": true,
-   "at": "2026-12-23T10:22:12Z"
+   "at": "2026-12-23T19:06:16Z"
   }
  },
  "items": [
   {
    "store": "Epic",
-   "id": "epic:b2472cbf4aba450cb3b11381e23636a8:2026-12-22T16:00:00Z",
-   "title": "Dungeon Clawler",
-   "url": "https://store.epicgames.com/en-US/p/dungeon-clawler-e9f16f",
-   "img": "https://cdn1.epicgames.com/spt-assets/501429a4254b439b9786564447bf28dc/dungeon-clawler-7sfc6.png",
-   "start": "2026-12-22T16:00:00Z",
-   "end": "2026-12-23T16:00:00Z",
-   "kind": "f2p_bonus",
-   "base": "",
-   "seen": "2026-12-21T21:08:47Z"
-  },
-  {
-   "store": "Epic",
    "id": "epic:86cc1add6fcb4338a3507126ecb8c12b:2026-12-23T16:00:00Z",
-   "title": "Mystery Game 8 - Holiday Sale 2026",
-   "url": "https://store.epicgames.com/en-US/free-games",
-   "img": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
+   "title": "Fortune Seller",
+   "url": "https://store.epicgames.com/en-US/p/fortune-seller-218103",
+   "img": "https://cdn1.epicgames.com/spt-assets/3c0718aa4b08464eb049d8c05afab31b/fortune-seller-dsox8.jpg",
    "start": "2026-12-23T16:00:00Z",
    "end": "2026-12-24T16:00:00Z",
    "kind": "f2p_bonus",
    "base": "",
    "seen": "2026-12-22T19:25:43Z"
+  },
+  {
+   "store": "Epic",
+   "id": "epic:b515df1279a240a493e3841f3e6a0dc3:2026-12-24T16:00:00Z",
+   "title": "Mystery Game 9 - Holiday Sale 2026",
+   "url": "https://store.epicgames.com/en-US/free-games",
+   "img": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
+   "start": "2026-12-24T16:00:00Z",
+   "end": "2026-12-25T16:00:00Z",
+   "kind": "f2p_bonus",
+   "base": "",
+   "seen": "2026-12-23T19:06:16Z"
   },
   {
    "store": "Steam",
@@ -87,10 +87,21 @@
  ],
  "history": [
   {
+   "id": "epic:b515df1279a240a493e3841f3e6a0dc3:2026-12-24T16:00:00Z",
+   "store": "Epic",
+   "title": "Mystery Game 9 - Holiday Sale 2026",
+   "url": "https://store.epicgames.com/en-US/free-games",
+   "start": "2026-12-24T16:00:00Z",
+   "end": "2026-12-25T16:00:00Z",
+   "kind": "f2p_bonus",
+   "base": "",
+   "seen": "2026-12-23T19:06:16Z"
+  },
+  {
    "id": "epic:86cc1add6fcb4338a3507126ecb8c12b:2026-12-23T16:00:00Z",
    "store": "Epic",
-   "title": "Mystery Game 8 - Holiday Sale 2026",
-   "url": "https://store.epicgames.com/en-US/free-games",
+   "title": "Fortune Seller",
+   "url": "https://store.epicgames.com/en-US/p/fortune-seller-218103",
    "start": "2026-12-23T16:00:00Z",
    "end": "2026-12-24T16:00:00Z",
    "kind": "f2p_bonus",
