@@ -1,40 +1,40 @@
 {
- "checked": "2026-12-26T10:14:57Z",
- "changed": "2026-12-25T18:48:21Z",
+ "checked": "2026-12-26T17:43:37Z",
+ "changed": "2026-12-26T17:43:37Z",
  "sources": {
   "Epic": {
    "ok": true,
-   "at": "2026-12-26T10:14:57Z"
+   "at": "2026-12-26T17:43:37Z"
   },
   "Steam": {
    "ok": true,
-   "at": "2026-12-26T10:14:57Z"
+   "at": "2026-12-26T17:43:37Z"
   }
  },
  "items": [
   {
    "store": "Epic",
-   "id": "epic:b147a2be906141109b85a94b5a8d54e0:2026-12-25T16:00:00Z",
-   "title": "DEATHLOOP",
-   "url": "https://store.epicgames.com/en-US/p/deathloop",
-   "img": "https://cdn1.epicgames.com/salesEvent/salesEvent/EGS_DEATHLOOP_ArkaneStudios_S1_2560x1440-bf6d342edbd2411ccf24e326852fca93",
-   "start": "2026-12-25T16:00:00Z",
-   "end": "2026-12-26T16:00:00Z",
-   "kind": "f2p_bonus",
-   "base": "",
-   "seen": "2026-12-24T18:54:24Z"
-  },
-  {
-   "store": "Epic",
    "id": "epic:a8e2ea044b3940f5ac72d4a6b287f3b4:2026-12-26T16:00:00Z",
-   "title": "Mystery Game 11 - Holiday Sale 2026",
-   "url": "https://store.epicgames.com/en-US/free-games",
-   "img": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
+   "title": "UNBEATABLE",
+   "url": "https://store.epicgames.com/en-US/p/unbeatable-e0ea49",
+   "img": "https://cdn1.epicgames.com/spt-assets/d87816d1c9bf4a348d604fe9e0eadf4e/unbeatable-1cwd2.jpg",
    "start": "2026-12-26T16:00:00Z",
    "end": "2026-12-27T16:00:00Z",
    "kind": "f2p_bonus",
    "base": "",
    "seen": "2026-12-25T18:48:21Z"
+  },
+  {
+   "store": "Epic",
+   "id": "epic:c44e9c5a41fd409baca8acb28887ecd8:2026-12-27T16:00:00Z",
+   "title": "Mystery Game 12 - Holiday Sale 2026",
+   "url": "https://store.epicgames.com/en-US/free-games",
+   "img": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
+   "start": "2026-12-27T16:00:00Z",
+   "end": "2026-12-28T16:00:00Z",
+   "kind": "f2p_bonus",
+   "base": "",
+   "seen": "2026-12-26T17:43:37Z"
   },
   {
    "store": "Steam",
@@ -75,10 +75,21 @@
  ],
  "history": [
   {
+   "id": "epic:c44e9c5a41fd409baca8acb28887ecd8:2026-12-27T16:00:00Z",
+   "store": "Epic",
+   "title": "Mystery Game 12 - Holiday Sale 2026",
+   "url": "https://store.epicgames.com/en-US/free-games",
+   "start": "2026-12-27T16:00:00Z",
+   "end": "2026-12-28T16:00:00Z",
+   "kind": "f2p_bonus",
+   "base": "",
+   "seen": "2026-12-26T17:43:37Z"
+  },
+  {
    "id": "epic:a8e2ea044b3940f5ac72d4a6b287f3b4:2026-12-26T16:00:00Z",
    "store": "Epic",
-   "title": "Mystery Game 11 - Holiday Sale 2026",
-   "url": "https://store.epicgames.com/en-US/free-games",
+   "title": "UNBEATABLE",
+   "url": "https://store.epicgames.com/en-US/p/unbeatable-e0ea49",
    "start": "2026-12-26T16:00:00Z",
    "end": "2026-12-27T16:00:00Z",
    "kind": "f2p_bonus",
@@ -501,17 +512,6 @@
    "end": "2026-10-22T17:00:00Z",
    "kind": "addon",
    "base": "Gear.Club Unlimited 3",
-   "seen": "2026-10-18T02:58:31Z"
-  },
-  {
-   "id": "steam:4841320:1855193",
-   "store": "Steam",
-   "title": "Squad Weapon Skins - Recon Team Pack",
-   "url": "https://store.steampowered.com/app/4841320/Squad_Weapon_Skins_Recon_Team_Pack",
-   "start": "",
-   "end": "2026-10-25T18:00:00Z",
-   "kind": "addon",
-   "base": "Squad",
    "seen": "2026-10-18T02:58:31Z"
   }
  ]
