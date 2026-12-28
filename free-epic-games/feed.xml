@@ -5,16 +5,24 @@
 <link rel="alternate" type="text/html" href="https://getbotdrop.com/free-epic-games/"/>
 <link rel="self" type="application/atom+xml" href="https://getbotdrop.com/free-epic-games/feed.xml"/>
 <id>https://getbotdrop.com/free-epic-games/</id>
-<updated>2026-12-27T19:51:37Z</updated>
+<updated>2026-12-28T22:38:30Z</updated>
 <author><name>BotDrop</name><uri>https://getbotdrop.com/</uri></author>
 <icon>https://getbotdrop.com/favicon.svg</icon>
 <entry>
-<title>Coming to Epic: Mystery Game 13 - Holiday Sale 2026 in-game bonus (free-to-play game)</title>
+<title>Coming to Epic: Mystery Game 14 - Holiday Sale 2026 in-game bonus (free-to-play game)</title>
 <link rel="alternate" type="text/html" href="https://store.epicgames.com/en-US/free-games"/>
+<id>tag:getbotdrop.com,2026:free-games/epic:6530149f2d574e2a923fe059027e1473:2026-12-29T16:00:00Z</id>
+<updated>2026-12-28T22:38:30Z</updated>
+<published>2026-12-28T22:38:30Z</published>
+<summary>Mystery Game 14 - Holiday Sale 2026 is a free-to-play game. The Epic offer is an in-game bonus from Dec 29, 2026, 16:00 UTC until Dec 30, 2026, 16:00 UTC. Check the store page for details.</summary>
+</entry>
+<entry>
+<title>Coming to Epic: Alien: Isolation in-game bonus (free-to-play game)</title>
+<link rel="alternate" type="text/html" href="https://store.epicgames.com/en-US/p/alien-isolation"/>
 <id>tag:getbotdrop.com,2026:free-games/epic:a531d855e14041518358f2d1f743adde:2026-12-28T16:00:00Z</id>
 <updated>2026-12-27T19:51:37Z</updated>
 <published>2026-12-27T19:51:37Z</published>
-<summary>Mystery Game 13 - Holiday Sale 2026 is a free-to-play game. The Epic offer is an in-game bonus from Dec 28, 2026, 16:00 UTC until Dec 29, 2026, 16:00 UTC. Check the store page for details.</summary>
+<summary>Alien: Isolation is a free-to-play game. The Epic offer is an in-game bonus from Dec 28, 2026, 16:00 UTC until Dec 29, 2026, 16:00 UTC. Check the store page for details.</summary>
 </entry>
 <entry>
 <title>Coming to Epic: Monument Valley 3 in-game bonus (free-to-play game)</title>
@@ -319,13 +327,5 @@
 <updated>2026-10-18T02:58:31Z</updated>
 <published>2026-10-18T02:58:31Z</published>
 <summary>Sker Ritual (Epic) is free to keep from Oct 22, 2026, 15:00 UTC until Oct 29, 2026, 15:00 UTC. Check the store page before claiming.</summary>
-</entry>
-<entry>
-<title>Free on Steam: Voidtrain - Big Catch</title>
-<link rel="alternate" type="text/html" href="https://store.steampowered.com/app/5007040/Voidtrain_Big_Catch"/>
-<id>tag:getbotdrop.com,2026:free-games/steam:5007040:1855506</id>
-<updated>2026-10-18T02:58:31Z</updated>
-<published>2026-10-18T02:58:31Z</published>
-<summary>Voidtrain - Big Catch (Steam add-on) is free to keep until Oct 19, 2026, 17:00 UTC. Needs the base game: Voidtrain. Check the store page before claiming.</summary>
 </entry>
 </feed>
